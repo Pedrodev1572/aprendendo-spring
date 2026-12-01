@@ -50,6 +50,9 @@ public class UsuarioService {
         usuarioRepository.deleteByEmail(email);
     }
 
+    public Usuario salvaUsuario(Usuario usuario) {
+        return usuario;
+    }
 }
 
 
